@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-code-desk-tools"
+version = "0.1.0"
+description = "Small standalone Python tools for long Claude Code sessions"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+
+[project.scripts]
+settings-layers = "settings_layers:main"
+compact-stats = "compact_stats:main"
+
+[tool.setuptools]
+py-modules = ["settings_layers", "compact_stats", "append_line", "long_run"]
