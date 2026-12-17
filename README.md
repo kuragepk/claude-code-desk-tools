@@ -8,12 +8,14 @@ Claude Codeを長く動かすときに使っている、小さなPythonの道具
 | `compact_stats.py` | 会話の圧縮が起きた回数とトークン数を、月ごとに数える |
 | `append_line.py` | 複数のプロセスから、1つのファイルへ行を失わずに追記する |
 | `long_run.py` | PIDを使ったロックと、Windowsのスリープの抑止 |
+| `ja_spacing_strings.py` | コードやJSONの文字列の中で、日本語と半角英数字の間の空白を詰める |
 
 ## 使い方
 
 ```
 python settings_layers.py --root C:\src\app
 python compact_stats.py --since 2026-01-01
+python ja_spacing_strings.py strings.json --line-regex '"ja": "' --check
 ```
 
 ```python

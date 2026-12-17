@@ -14,6 +14,7 @@ license-files = ["LICENSE"]
 [project.scripts]
 settings-layers = "settings_layers:main"
 compact-stats = "compact_stats:main"
+ja-spacing-strings = "ja_spacing_strings:main"
 
 [tool.setuptools]
-py-modules = ["settings_layers", "compact_stats", "append_line", "long_run"]
+py-modules = ["settings_layers", "compact_stats", "append_line", "long_run", "ja_spacing_strings"]
