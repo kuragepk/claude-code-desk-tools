@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "claude-code-desk-tools"
-version = "0.1.0"
+version = "0.2.0"
 description = "Small standalone Python tools for long Claude Code sessions"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -15,6 +15,10 @@ license-files = ["LICENSE"]
 settings-layers = "settings_layers:main"
 compact-stats = "compact_stats:main"
 ja-spacing-strings = "ja_spacing_strings:main"
+agent-watch = "agent_watch:main"
+tool-usage = "tool_usage:main"
+gitbrief = "gitbrief:main"
 
 [tool.setuptools]
-py-modules = ["settings_layers", "compact_stats", "append_line", "long_run", "ja_spacing_strings"]
+py-modules = ["settings_layers", "compact_stats", "append_line", "long_run", "ja_spacing_strings",
+              "agent_watch", "tool_usage", "gitbrief", "jl", "sub", "memory_links"]
